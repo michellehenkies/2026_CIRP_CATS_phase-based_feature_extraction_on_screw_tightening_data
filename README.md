@@ -1,1 +1,1 @@
-# 2026_CIRP_CATS_phase-based_feature_extraction_on_screw_tightening_data
+# Phase-Based Feature Extraction for Machine Learning in Screw Tightening Processes
